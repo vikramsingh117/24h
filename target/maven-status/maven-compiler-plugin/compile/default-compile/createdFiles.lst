@@ -1,0 +1,4 @@
+com/ecommerce/event/Event.class
+com/ecommerce/model/Order.class
+com/ecommerce/processor/EventProcessor.class
+com/ecommerce/event/OrderCreatedEvent.class
